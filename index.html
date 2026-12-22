@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kloklo: politika privatnosti i brisanje naloga</title>
+<style>
+  :root { --wine:#7a1f33; --gold:#c9a043; --cream:#f7efe4; --ink:#2b1a1d; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--cream); }
+  header { background:linear-gradient(135deg,#4d0f1f,var(--wine) 60%,#b0643a); color:#fff; padding:40px 20px 32px; }
+  header .brand { color:var(--gold); letter-spacing:.3em; font-weight:700; font-size:14px; }
+  header h1 { margin:8px 0 0; font-size:28px; }
+  main { max-width:760px; margin:0 auto; padding:8px 20px 48px; }
+  nav { margin:16px 0; }
+  nav a { color:var(--wine); margin-right:16px; font-weight:600; }
+  section { background:#fff; border-radius:16px; padding:20px 24px; margin:16px 0; box-shadow:0 1px 3px rgba(0,0,0,.08); }
+  h2 { color:var(--wine); margin-top:0; }
+  ol li { margin-bottom:6px; }
+  .btn { display:inline-block; background:var(--wine); color:#fff; padding:10px 18px; border-radius:24px; text-decoration:none; font-weight:600; }
+  footer { text-align:center; color:#7b6a6d; font-size:14px; padding-bottom:32px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">KLOKLO</div>
+  <h1>Politika privatnosti i brisanje naloga<br><small style="font-weight:400;font-size:18px">Privacy policy and account deletion</small></h1>
+</header>
+<main>
+  <nav><a href="#brisanje">Brisanje naloga</a><a href="#sr">Privatnost</a><a href="#delete">Delete account</a><a href="#en">Privacy (English)</a></nav>
+
+  <section id="brisanje">
+    <h2>Brisanje naloga i podataka</h2>
+    <p>Aplikacija Kloklo (com.kloklo.app). Kontakt: ilijal559@gmail.com</p>
+    <p><strong>U aplikaciji:</strong></p>
+    <ol>
+      <li>Otvori meni (☰ gore desno).</li>
+      <li>Pod „Google nalog“ izaberi <strong>Obriši nalog</strong> i potvrdi.</li>
+    </ol>
+    <p>Brišu se tvoj Kloklo nalog i sva pića, kolekcije i slike sačuvani u oblaku (Firebase). Podaci na telefonu ostaju dok ne obrišeš aplikaciju.</p>
+    <p><strong>Bez aplikacije:</strong> pošalji zahtev sa mail adrese Google naloga kojim si se prijavio. Obrišemo nalog i sve podatke u oblaku u roku od 30 dana i javimo ti kad je gotovo. Ništa ne zadržavamo.</p>
+    <p><a class="btn" href="mailto:ilijal559@gmail.com?subject=Kloklo%20-%20brisanje%20naloga&amp;body=Molim%20vas%20da%20obri%C5%A1ete%20moj%20Kloklo%20nalog%20i%20sve%20podatke.">Pošalji zahtev za brisanje</a></p>
+  </section>
+
+  <section id="sr">
+    <h2>Politika privatnosti</h2>
+      <p>Poslednja izmena: 23. decembar 2026.</p>
+      <p>Kloklo čuva tvoju kolekciju pića (nazive, cene, ocene, beleške i slike) na tvom telefonu. Ne prodajemo i ne delimo tvoje podatke i ne prikazujemo reklame.</p>
+      <p>Kamera i slike: slike koje napraviš ili izabereš ostaju na telefonu. Bez prijave, etiketa se čita na samom telefonu (ML Kit i Tesseract) i slika se ne šalje nigde.</p>
+      <p>AI prepoznavanje (samo kad si prijavljen): slika etikete, umanjena, šalje se preko našeg servera (Cloudflare) modelu Claude kompanije Anthropic, koji vraća naziv i podatke o piću. Slike ne čuvamo. Anthropic ne koristi te slike za treniranje modela i čuva ih samo kratko, po svojim pravilima. Server čuva samo broj zahteva po nalogu za taj dan, radi dnevnog ograničenja.</p>
+      <p>Google nalog (opciono): ako se prijaviš, tvoja kolekcija i umanjene slike čuvaju se u Google Firebase servisu (Firebase Authentication i Cloud Firestore), samo pod tvojim nalogom, da bi mogli da se vrate na drugom telefonu. Vidi ih samo tvoj nalog. Čuvamo tvoj mail i ime sa Google naloga radi prijave.</p>
+      <p>Brisanje naloga: u meniju, pod Google nalogom, izaberi „Obriši nalog“: brišu se tvoji podaci iz oblaka i sam nalog u aplikaciji. Možeš i da pišeš na ilijal559@gmail.com ili da pošalješ zahtev na ovoj stranici. Brisanje aplikacije briše podatke sa telefona.</p>
+      <p>Aplikacija je namenjena punoletnima (18+).</p>
+      <p>Pitanja: ilijal559@gmail.com</p>
+  </section>
+
+  <section id="delete">
+    <h2>Delete your account and data</h2>
+    <p>App: Kloklo (com.kloklo.app). Contact: ilijal559@gmail.com</p>
+    <p><strong>In the app:</strong></p>
+    <ol>
+      <li>Open the menu (☰ at the top right).</li>
+      <li>Under “Google account”, choose <strong>Delete account</strong> and confirm.</li>
+    </ol>
+    <p>Your Kloklo account and all drinks, collections and photos stored in the cloud (Firebase) are deleted. Data on your phone stays until you uninstall the app.</p>
+    <p><strong>Without the app:</strong> send a request from the email address of the Google account you signed in with. We delete the account and all cloud data within 30 days and let you know when it's done. Nothing is kept.</p>
+    <p><a class="btn" href="mailto:ilijal559@gmail.com?subject=Kloklo%20-%20account%20deletion&amp;body=Please%20delete%20my%20Kloklo%20account%20and%20all%20my%20data.">Request account deletion</a></p>
+  </section>
+
+  <section id="en">
+    <h2>Privacy policy</h2>
+      <p>Last updated: 23 December 2026.</p>
+      <p>Kloklo keeps your drinks collection (names, prices, ratings, notes and photos) on your phone. We do not sell or share your data and show no ads.</p>
+      <p>Camera and photos: photos you take or pick stay on your phone. When you are not signed in, labels are read on the device (ML Kit and Tesseract) and the photo is not sent anywhere.</p>
+      <p>AI recognition (only when signed in): a reduced copy of the label photo is sent through our server (Cloudflare) to Anthropic&#x27;s Claude model, which returns the drink&#x27;s name and details. We do not store the photos. Anthropic does not use them to train its models and keeps them only briefly, under its own policies. The server keeps only a per-account count of requests for the day, for the daily limit.</p>
+      <p>Google account (optional): if you sign in, your collection and small copies of your photos are stored in Google Firebase (Firebase Authentication and Cloud Firestore) under your account only, so you can restore them on another phone. Only your account can read them. We keep the email and name of your Google account for sign-in.</p>
+      <p>Account deletion: in the menu, under Google account, choose “Delete account”: your cloud data and your app account are deleted. You can also write to ilijal559@gmail.com or send a request at this page. Uninstalling the app removes the data on your phone.</p>
+      <p>The app is intended for adults (18+).</p>
+      <p>Questions: ilijal559@gmail.com</p>
+  </section>
+</main>
+<footer>Kloklo · ilijal559@gmail.com</footer>
+</body>
+</html>
