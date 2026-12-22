@@ -444,7 +444,6 @@ DZIN	Castelgy London Dry Gin	Castelgy	London Dry		37.5	700		640	B
 DZIN	After Work Gin	After Work	Dry gin			700		900	B
 DZIN	NNV Urban Distillery London Dry	NNV	London Dry	Srbija		700		1800	B
 DZIN	Kingsmill Gin	Kingsmill	Dry gin			500		930	B
-DZIN	Larios Dry Gin	Larios	Dry gin	Španija	37.5	1000		500	B
 DZIN	Rubin Dry Gin	Rubin	Dry gin	Srbija		1000		920	B
 DZIN	Hendrick's Grand Cabaret	Hendrick's	Premium gin	Škotska	43.4	700		5910	P
 DZIN	Bickens London Dry	Bickens	London Dry		40	1000		2244	D
@@ -481,7 +480,6 @@ DZIN	Malfy Gin Rosa	Malfy	Flavored gin	Italija	41	700		3625	P
 DZIN	Malfy Originale	Malfy	Premium gin	Italija	41	700		3935	P
 DZIN	Lordson Pink Gin	Lordson	Flavored gin			700		699	B
 DZIN	Beefeater 24	Beefeater	Premium gin	Engleska	45	700		3679	P
-LIKER	Baileys Original Irish Cream	Baileys	Krem liker	Irska	17	700		1889	B
 LIKER	Zarić Medena Liker	Destilerija Zarić	Medeni liker	Srbija		700		2830	D
 LIKER	Baileys Light	Baileys	Krem liker	Irska		700		2699	D
 LIKER	Stara Sokolova Orahovača	Stara Sokolova	Orahovača	Srbija	30	700		2994	D
@@ -536,7 +534,6 @@ LIKER	Ricard Pastis	Pernod Ricard	Aperitiv	Francuska	45	700		1864	B
 LIKER	Chambord	Chambord	Voćni liker	Francuska	16.5	700		4099	P
 LIKER	Kejzar Borovnica	Kejzar	Voćni liker	Srbija		700		1799	B
 LIKER	Monin Breskva	Monin	Voćni liker	Francuska		700		1699	B
-LIKER	Gorki List Pelinkovac	Gorki List	Pelinkovac	Srbija		700		1149	B
 LIKER	Premia Pelinkovac	Maxi	Pelinkovac	Srbija		700		774	B
 LIKER	Simex Pelinkovac	Simex	Pelinkovac	Srbija	28	700		799	B
 LIKER	Zlatni Pelin Pelinkovac	Zlatni Pelin	Pelinkovac	Srbija		1000		999	B
@@ -698,7 +695,6 @@ RAKIJA	Hubert Dunja Barrique	Hubert	Dunja	Srbija		700		4015	P
 RAKIJA	Krstašica Kruška	Krstašica	Kruška	Srbija		700		2600	D
 RAKIJA	Srpska Trojka Viljamovka sa Plodom Lux	Srpska Trojka	Viljamovka	Srbija		700		8870	S
 RAKIJA	Gružanska Nit Medovača	Gružanska Nit	Medovača	Srbija		700		3300	D
-RAKIJA	Tok Šljiva 4	Tok	Šljiva	Srbija		700	4	3550	P
 RAKIJA	Ranovac Ćirilica Šljiva	Ranovac	Šljiva	Srbija		700		4435	P
 RAKIJA	Brđanka Šljivovica	Brđanka	Šljiva	Srbija		700		2710	D
 RAKIJA	Troglav Rakija od Kajsije	Troglav	Kajsija	Srbija		700		3305	D
@@ -1456,7 +1452,6 @@ VINO	Imperator Maximianus	Imperator	Crveno, kupaža	Srbija		750		3326	D
 VINO	Cilić Cabernet Sauvignon Merlot	Cilić	Crveno, Cabernet Sauvignon, Merlot	Srbija		750		2336	D
 VINO	Aleksić Amanet	Aleksić	Crveno, kupaža	Srbija		750		1845	B
 VINO	Epigenia Prokupac	Epigenia	Crveno, Prokupac	Srbija		750		1770	B
-VINO	Đoković Syrah	Đoković	Crveno, Syrah	Srbija		750		5355	P
 VINO	Bikicki Lily	Bikicki	Crveno, kupaža	Srbija		750		2455	D
 VINO	Cilić Onyx	Cilić	Crveno, kupaža	Srbija		750		3325	D
 VINO	Doja Breg Cabernet Sauvignon	Doja	Crveno, Cabernet Sauvignon	Srbija		750		5751	P
@@ -1636,19 +1631,13 @@ VINO	Molovin Poligraf Rose	Molovin	Roze, kupaža	Srbija		750		500	B
 VINO	Aleksandrović Varijanta	Aleksandrović	Roze, kupaža	Srbija		750		1199	B
 VINO	Doja Rose	Doja	Roze, kupaža	Srbija		750		800	B
 VISKI	Jameson Irish Whiskey	Jameson	Blended Irish	Irska	40	700		2188	D
-VISKI	Fireball Cinnamon Whisky	Fireball	Flavored Whisky	Kanada	33	700		1799	B
-BURBON	Western Gold Bourbon	Western Gold	Bourbon	SAD	40	700		1400	B
 VISKI	Ben Bracken Speyside Single Malt 3	Ben Bracken	Single Malt	Škotska	40	700	3	2000	D
-VISKI	Johnnie Walker Black Label	Johnnie Walker	Blended Scotch	Škotska	40	700	12	3589	P
-VISKI	Glenfiddich 21	Glenfiddich	Single Malt	Škotska	40	700	21	44500	K
-VISKI	Glenmorangie Original	Glenmorangie	Single Malt	Škotska	40	700	10	5275	P
 VISKI	Bellevoye Blue	Bellevoye	Blended Malt	Francuska	40	700		5915	P
 VISKI	Glen Scotia 25	Glen Scotia	Single Malt	Škotska	48.8	700	25	121700	K
 VISKI	Balvenie 21 PortWood	Balvenie	Single Malt	Škotska	40	700	21	83650	K
 VISKI	Glenfiddich 23 Grand Cru	Glenfiddich	Single Malt	Škotska	40	700	23	92250	K
 VISKI	Monkey Shoulder Smokey	Monkey Shoulder	Blended Malt	Škotska	40	700		5865	P
 VISKI	Johnnie Walker Gold Label Reserve	Johnnie Walker	Blended Scotch	Škotska	40	700		5500	P
-BURBON	Stars & Stripes Bourbon	Stars & Stripes	Bourbon	SAD	40	700		1008	B
 VISKI	Glengannon 5	Glengannon	Blended Scotch	Škotska	40	700	5	828	B
 VISKI	Tenjaku Blended	Tenjaku	Japanese Blended	Japan	40	700		3840	P
 VISKI	Glen Broch	Glen Broch	Blended Scotch	Škotska	40	700		1524	B
@@ -1682,7 +1671,6 @@ VISKI	Redbreast 12	Redbreast	Single Pot Still	Irska	40	700	12	7739	S
 VISKI	Fuji Single Malt	Fuji	Japanese Malt	Japan	46	700		13450	S
 VISKI	Fuji Single Grain	Fuji	Japanese Grain	Japan	46	700		14300	S
 VISKI	Chivas Regal 15	Chivas Regal	Blended Scotch	Škotska	40	700	15	8500	S
-VISKI	Glenfiddich 15 Solera	Glenfiddich	Single Malt	Škotska	40	700	15	9320	S
 VISKI	Chivas Regal 13 Extra	Chivas Regal	Blended Scotch	Škotska	40	700	13	5454	P
 VISKI	Glenmorangie 15 Cadboll	Glenmorangie	Single Malt	Škotska	43	700	15	16050	S
 VISKI	Dimple 15	Dimple	Blended Scotch	Škotska	40	700	15	4700	P
@@ -1732,17 +1720,14 @@ VISKI	Oban 14	Oban	Single Malt	Škotska	43	700	14	10905	S
 VOTKA	Rachmaninoff	Rachmaninoff	Votka	Nemačka	37.5	1000		639	B
 VOTKA	Dragon Vodka	Dragon	Votka			700		1179	B
 VOTKA	X Vodka 6x Destilled	X Vodka	Votka	Austrija		700		1499	B
-VOTKA	Belvedere Pure	Belvedere	Votka	Poljska	40	700		4999	P
 VOTKA	Belvedere 10	Belvedere	Votka	Poljska	40	700		27890	K
 VOTKA	Fjorowka	Fjorowka	Votka		37.5	700		420	B
 VOTKA	Absolut Pears	Absolut	Flavored votka	Švedska	40	700		2124	D
 VOTKA	Three Sixty Original	Three Sixty	Votka	Nemačka	37.5	700		1679	B
 VOTKA	Super B Premium Vodka	Super B	Votka		40	700		769	B
 VOTKA	X Vodka 12x Destilled	X Vodka	Votka	Austrija		700		5299	P
-VOTKA	Chase Potato Vodka	Chase	Votka	Engleska	40	700		6399	P
 VOTKA	Opaline Vodka	Opaline	Votka			700		719	B
 VOTKA	Simex Vodka S	Simex	Votka	Srbija		700		709	B
-VOTKA	Rubin Atlantic Vodka	Rubin	Votka	Srbija	40	1000		929	B
 VOTKA	Ecomex Vodka 1906	Ecomex	Votka	Srbija		700		699	B
 VOTKA	Finlandia Cranberry	Finlandia	Flavored votka	Finska	37.5	1000		1900	B
 VOTKA	Luksusowa	Luksusowa	Votka	Poljska	40	700		660	B
@@ -1751,11 +1736,9 @@ VOTKA	Keglevich Šumsko Voće	Keglevich	Flavored votka	Italija	18	700		1099	B
 VOTKA	Prokupac Vodka	Prokupac	Votka	Srbija		1000		999	B
 VOTKA	Badel Vigor Classic	Badel	Votka	Hrvatska		1000		1154	B
 VOTKA	Ruskov Votka	Ruskov	Votka			700		623	B
-VOTKA	Absolut Blue	Absolut	Votka	Švedska	40	700		1799	B
 VOTKA	Puschkin Black Sun	Puschkin	Votka	Nemačka		700		1264	B
 VOTKA	Absolut Elyx	Absolut	Votka	Švedska	42.3	700		6499	P
 VOTKA	Krupnik Vodka	Krupnik	Votka	Poljska		700		699	B
-VOTKA	Keglevich Classic	Keglevich	Votka	Italija		700		1049	B
 VOTKA	Takovo Vodka Baltic	Swisslion Takovo	Votka	Srbija		1000		1149	B
 VOTKA	Simex Vodka Balkan	Simex	Votka	Srbija		500		469	B
 VOTKA	Barska Classic	Barska	Votka		40	700		616	B
