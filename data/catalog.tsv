@@ -1,0 +1,426 @@
+# vrsta	naziv	brend	stil	zemlja	alkohol	ml	starost	cena_rsd	klasa
+# klasa: B=Budžet, D=Dobar odnos cena/kvalitet, P=Premium, S=Super premium, K=Kolekcionarsko
+# Cene: okvirne, najniže viđene u srpskim prodavnicama (eponuda.com, decembar 2026); * = procena
+VISKI	Jameson Original	Jameson	Blended Irish	Irska	40	700		2300	D
+VISKI	Jameson Black Barrel	Jameson	Blended Irish	Irska	40	700		3600*	P
+VISKI	Jameson Caskmates Stout	Jameson	Blended Irish	Irska	40	700		3200*	D
+VISKI	Jameson Triple Triple	Jameson	Blended Irish	Irska	40	700		2580	D
+VISKI	Jameson 18	Jameson	Blended Irish	Irska	40	700	18	14000*	S
+VISKI	Bushmills Original	Bushmills	Blended Irish	Irska	40	700		2080	D
+VISKI	Bushmills Black Bush	Bushmills	Blended Irish	Irska	40	700		3200	D
+VISKI	Bushmills 10 Single Malt	Bushmills	Single Malt	Irska	40	700	10	4450	P
+VISKI	Tullamore D.E.W.	Tullamore	Blended Irish	Irska	40	700		2300*	D
+VISKI	Teeling Small Batch	Teeling	Blended Irish	Irska	46	700		2430	P
+VISKI	Dundalgan Irish Whiskey	Dundalgan	Blended Irish	Irska	40	700		1400	B
+VISKI	O'Liam Irish Whiskey	O'Liam	Blended Irish	Irska	40	700		720	B
+VISKI	Johnnie Walker Red Label	Johnnie Walker	Blended Scotch	Škotska	40	700		1600	B
+VISKI	Johnnie Walker Black Label 12	Johnnie Walker	Blended Scotch	Škotska	40	700	12	3590	D
+VISKI	Johnnie Walker Black Ruby	Johnnie Walker	Blended Scotch	Škotska	40	700		3600	D
+VISKI	Johnnie Walker Double Black	Johnnie Walker	Blended Scotch	Škotska	40	700		7020	P
+VISKI	Johnnie Walker Gold Reserve	Johnnie Walker	Blended Scotch	Škotska	40	700		5500	P
+VISKI	Johnnie Walker 18	Johnnie Walker	Blended Scotch	Škotska	40	700	18	13180	S
+VISKI	Johnnie Walker Blue Label	Johnnie Walker	Blended Scotch	Škotska	40	700		25065	K
+VISKI	Chivas Regal 12	Chivas Regal	Blended Scotch	Škotska	40	700	12	3700	D
+VISKI	Chivas Regal 18	Chivas Regal	Blended Scotch	Škotska	40	700	18	8900	S
+VISKI	Royal Salute 21	Royal Salute	Blended Scotch	Škotska	40	700	21	19230	S
+VISKI	Chivas Regal 25	Chivas Regal	Blended Scotch	Škotska	40	700	25	58550	K
+VISKI	Ballantine's Finest	Ballantine's	Blended Scotch	Škotska	40	700		1400	B
+VISKI	Ballantine's 10	Ballantine's	Blended Scotch	Škotska	40	700	10	4635	D
+VISKI	Grant's Triple Wood	Grant's	Blended Scotch	Škotska	40	700		1200	B
+VISKI	The Famous Grouse	Famous Grouse	Blended Scotch	Škotska	40	700		2000*	B
+VISKI	Naked Grouse	Naked Grouse	Blended Malt	Škotska	40	700		4000	D
+VISKI	Clan Campbell	Clan Campbell	Blended Scotch	Škotska	40	700		1745	B
+VISKI	Long John	Long John	Blended Scotch	Škotska	40	700		1240	B
+VISKI	Teacher's Highland Cream	Teacher's	Blended Scotch	Škotska	40	700		1600*	B
+VISKI	Label 5	Label 5	Blended Scotch	Škotska	40	700		1477	B
+VISKI	Old Smuggler	Old Smuggler	Blended Scotch	Škotska	40	700		1430	B
+VISKI	John Barr Finest	John Barr	Blended Scotch	Škotska	40	700		1500	B
+VISKI	J&B Rare	J&B	Blended Scotch	Škotska	40	700		1900*	B
+VISKI	Dewar's White Label	Dewar's	Blended Scotch	Škotska	40	700		1900*	B
+VISKI	Queen Margot 3 YO	Queen Margot	Blended Scotch	Škotska	40	700	3	900	B
+VISKI	Winchester	Winchester	Blended	Škotska	40	700		1150	B
+VISKI	Monkey Shoulder	Monkey Shoulder	Blended Malt	Škotska	40	700		4200	P
+VISKI	Glenfiddich 12	Glenfiddich	Single Malt, Speyside	Škotska	40	700	12	6240	P
+VISKI	Glenfiddich 15	Glenfiddich	Single Malt, Speyside	Škotska	40	700	15	9500*	P
+VISKI	Glenfiddich 18	Glenfiddich	Single Malt, Speyside	Škotska	40	700	18	21020	S
+VISKI	Glenfiddich Project XX	Glenfiddich	Single Malt, Speyside	Škotska	47	700		17200	S
+VISKI	Glenfiddich 21 Gran Reserva	Glenfiddich	Single Malt, Speyside	Škotska	40	700	21	44500	K
+VISKI	The Glenlivet 12	Glenlivet	Single Malt, Speyside	Škotska	40	700	12	5500*	P
+VISKI	The Glenlivet 18	Glenlivet	Single Malt, Speyside	Škotska	40	700	18	12000	S
+VISKI	Glenmorangie Original 10	Glenmorangie	Single Malt, Highland	Škotska	40	700	10	5275	P
+VISKI	Glenmorangie Quinta Ruban	Glenmorangie	Single Malt, Highland	Škotska	46	700	14	9050	S
+VISKI	Glenmorangie Nectar d'Or	Glenmorangie	Single Malt, Highland	Škotska	46	700	12	10570	S
+VISKI	Glenmorangie Signet	Glenmorangie	Single Malt, Highland	Škotska	46	700		41300	K
+VISKI	The Macallan 12 Double Cask	Macallan	Single Malt, Speyside	Škotska	40	700	12	12000*	S
+VISKI	The Balvenie 12 DoubleWood	Balvenie	Single Malt, Speyside	Škotska	40	700	12	9000*	S
+VISKI	Lagavulin 16	Lagavulin	Single Malt, Islay	Škotska	43	700	16	15000	S
+VISKI	Lagavulin 8	Lagavulin	Single Malt, Islay	Škotska	48	700	8	15400	S
+VISKI	Laphroaig 10	Laphroaig	Single Malt, Islay	Škotska	40	700	10	6420	P
+VISKI	Ardbeg 10	Ardbeg	Single Malt, Islay	Škotska	46	700	10	9915	P
+VISKI	Ardbeg Uigeadail	Ardbeg	Single Malt, Islay	Škotska	54.2	700		14505	S
+VISKI	Talisker 10	Talisker	Single Malt, Island	Škotska	45.8	700	10	5160	P
+VISKI	Highland Park 12	Highland Park	Single Malt, Island	Škotska	40	700	12	6200	P
+VISKI	Highland Park 18	Highland Park	Single Malt, Island	Škotska	43	700	18	21050	S
+VISKI	Jura 10	Jura	Single Malt, Island	Škotska	40	700	10	5440	D
+VISKI	The Dalmore 12	Dalmore	Single Malt, Highland	Škotska	40	700	12	8775	P
+VISKI	The Dalmore 18	Dalmore	Single Malt, Highland	Škotska	43	700	18	37065	K
+VISKI	Aberlour 12	Aberlour	Single Malt, Speyside	Škotska	40	700	12	6560	P
+VISKI	Aberlour A'bunadh	Aberlour	Single Malt, Speyside	Škotska	60	700		12665	S
+VISKI	Cardhu 12	Cardhu	Single Malt, Speyside	Škotska	40	700	12	6900	P
+VISKI	Cragganmore 12	Cragganmore	Single Malt, Speyside	Škotska	40	700	12	7235	P
+VISKI	The Singleton of Dufftown 12	Singleton	Single Malt, Speyside	Škotska	40	700	12	4500	D
+VISKI	Glen Moray 12	Glen Moray	Single Malt, Speyside	Škotska	40	700	12	5100	D
+VISKI	Tamnavulin Double Cask	Tamnavulin	Single Malt, Speyside	Škotska	40	700		2950	D
+VISKI	Loch Lomond Inchmurrin 12	Loch Lomond	Single Malt, Highland	Škotska	46	700	12	7160	P
+VISKI	Glen Scotia Double Cask	Glen Scotia	Single Malt, Campbeltown	Škotska	46	700		6170	P
+VISKI	Nikka From the Barrel	Nikka	Blended Japanese	Japan	51.4	500		6790	S
+VISKI	Nikka Coffey Malt	Nikka	Japanese Malt	Japan	45	700		11850	S
+VISKI	Hibiki Japanese Harmony	Hibiki	Blended Japanese	Japan	43	700		23000	S
+VISKI	Suntory Toki	Suntory	Blended Japanese	Japan	43	700		4500*	D
+VISKI	The Chita Single Grain	Suntory	Single Grain	Japan	43	700		10100	P
+VISKI	Yamazaki 12	Yamazaki	Single Malt	Japan	43	700	12	25000*	K
+VISKI	Tenjaku Pure Malt	Tenjaku	Japanese Malt	Japan	40	700		5460	P
+VISKI	Jack Daniel's Old No. 7	Jack Daniel's	Tennessee	SAD	40	700		2700	D
+VISKI	Jack Daniel's Gentleman Jack	Jack Daniel's	Tennessee	SAD	40	700		4990	P
+VISKI	Jack Daniel's Single Barrel	Jack Daniel's	Tennessee	SAD	45	700		6500*	P
+VISKI	Jack Daniel's Tennessee Honey	Jack Daniel's	Tennessee, aromatizovan	SAD	35	700		2700	D
+VISKI	Jack Daniel's Tennessee Apple	Jack Daniel's	Tennessee, aromatizovan	SAD	35	700		2700	D
+VISKI	Jack Daniel's Tennessee Fire	Jack Daniel's	Tennessee, aromatizovan	SAD	35	700		2700	D
+VISKI	Bulleit Rye	Bulleit	American Rye	SAD	45	700		4600	P
+VISKI	Fireball Cinnamon	Fireball	Aromatizovan	Kanada	33	700		1800	B
+VISKI	Skrewball Peanut Butter	Skrewball	Aromatizovan	SAD	35	700		2664	B
+BURBON	Jim Beam White Label	Jim Beam	Kentucky Straight	SAD	40	700		2425	B
+BURBON	Jim Beam Black	Jim Beam	Kentucky Straight	SAD	43	700		2900*	D
+BURBON	Jim Beam Honey	Jim Beam	Aromatizovan	SAD	32.5	700		2385	B
+BURBON	Jim Beam Double Oak	Jim Beam	Kentucky Straight, dupla hrastova bačva	SAD	43	700		3300*	D
+BURBON	Bulleit Bourbon	Bulleit	Kentucky Straight	SAD	45	700		3360	D
+BURBON	Maker's Mark	Maker's Mark	Wheated, Kentucky	SAD	45	700		4610	P
+BURBON	Four Roses Bourbon	Four Roses	Kentucky Straight	SAD	40	700		2600*	D
+BURBON	Four Roses Single Barrel	Four Roses	Single Barrel	SAD	50	700		5000	P
+BURBON	Knob Creek 9	Knob Creek	Small Batch	SAD	50	700	9	6880	P
+BURBON	Woodford Reserve	Woodford Reserve	Small Batch	SAD	43.2	700		5800*	P
+BURBON	Buffalo Trace	Buffalo Trace	Kentucky Straight	SAD	40	700		4500*	D
+BURBON	Eagle Rare 10	Eagle Rare	Single Barrel	SAD	45	700	10	7500*	P
+BURBON	Wild Turkey 101	Wild Turkey	Kentucky Straight	SAD	50.5	700		3800*	D
+BURBON	Evan Williams Black Label	Evan Williams	Kentucky Straight	SAD	43	700		2460	D
+BURBON	Stars & Stripes	Stars & Stripes	Bourbon	SAD	40	700		1008	B
+BURBON	Western Gold	Western Gold	Bourbon	SAD	40	700		1400	B
+VINJAK	Hennessy VS	Hennessy	Cognac VS	Francuska	40	700		3700	D
+VINJAK	Hennessy VSOP	Hennessy	Cognac VSOP	Francuska	40	700		6480	P
+VINJAK	Hennessy XO	Hennessy	Cognac XO	Francuska	40	700		30000	S
+VINJAK	Martell VS	Martell	Cognac VS	Francuska	40	700		4140	D
+VINJAK	Martell VSOP	Martell	Cognac VSOP	Francuska	40	700		7000	P
+VINJAK	Martell Cordon Bleu	Martell	Cognac XO	Francuska	40	700		23130	S
+VINJAK	Martell XO	Martell	Cognac XO	Francuska	40	700		21590	S
+VINJAK	Rémy Martin VSOP	Rémy Martin	Cognac VSOP	Francuska	40	700		7000	P
+VINJAK	Rémy Martin XO	Rémy Martin	Cognac XO	Francuska	40	700		26250	S
+VINJAK	Courvoisier VS	Courvoisier	Cognac VS	Francuska	40	700		3000	D
+VINJAK	Courvoisier XO	Courvoisier	Cognac XO	Francuska	40	700		25480	S
+VINJAK	Pierre Ferrand 10 Générations	Pierre Ferrand	Cognac	Francuska	46	500		4700	P
+VINJAK	Saint-Rémy VSOP	Saint-Rémy	Brandy VSOP	Francuska	36	700		1560	B
+VINJAK	Ararat 5	Ararat	Jermenski brendi	Jermenija	40	700	5	2124	D
+VINJAK	Ararat 10	Ararat	Jermenski brendi	Jermenija	40	700	10	4500	P
+VINJAK	Ararat Nairi 20	Ararat	Jermenski brendi	Jermenija	41	700	20	11580	S
+VINJAK	Sarajishvili XO	Sarajishvili	Gruzijski brendi	Gruzija	40	700		14460	S
+VINJAK	Metaxa 5 Stars	Metaxa	Grčki brendi	Grčka	38	700		2200*	B
+VINJAK	Metaxa 7 Stars	Metaxa	Grčki brendi	Grčka	40	700		3200*	D
+VINJAK	Metaxa 12 Stars	Metaxa	Grčki brendi	Grčka	40	700		5500*	P
+VINJAK	Rubin Vinjak	Rubin	Vinjak	Srbija	40	700		800	B
+VINJAK	Rubin Vinjak 5	Rubin	Vinjak	Srbija	40	700	5	1950	D
+VINJAK	Rubin Vinjak 5 VSOP	Rubin	Vinjak VSOP	Srbija	40	700	5	2350	D
+VINJAK	Ćirilica vinjak	Ćirilica	Vinjak	Srbija	40	700		3900	P
+VINJAK	Aleksandrović Vinjak XO	Aleksandrović	Vinjak XO	Srbija	40	700		7000	P
+VINJAK	Stari Hrast vinjak	Stari Hrast	Vinjak	Srbija	40	700		3300	D
+VINJAK	Podrum Palić vinjak	Palić	Vinjak	Srbija	40	700		1500	B
+VINJAK	Milojević Guja vinjak	Milojević	Vinjak	Srbija	40	700		4700	P
+VINJAK	Srpska Trojka Stari vinjak 10	Srpska Trojka	Vinjak	Srbija	40	700	10	17095	S
+VINJAK	Badel Prima Brand	Badel	Brendi	Hrvatska	35	700		1010	B
+RAKIJA	Žuta Osa šljivovica	Žuta Osa	Šljiva	Srbija	42	700		3500	P
+RAKIJA	Zarić Kraljica šljiva	Zarić	Šljiva	Srbija	42	700		3180	P
+RAKIJA	Zarić Kraljica 14	Zarić	Šljiva, odležala	Srbija	42	700	14	15200	S
+RAKIJA	Zarić Nostalgija dunja	Zarić	Dunja	Srbija	40	700		3750	P
+RAKIJA	Zarić Medena	Zarić	Medovača	Srbija	30	700		2180	D
+RAKIJA	Gorda šljiva	Gorda	Šljiva	Srbija	40	700		3280	P
+RAKIJA	Gorda dunja	Gorda	Dunja	Srbija	40	700		3380	P
+RAKIJA	Manastir Kovilj šljiva	Kovilj	Šljiva	Srbija	40	700		3150	P
+RAKIJA	Manastir Kovilj dunja	Kovilj	Dunja	Srbija	40	700		2750	D
+RAKIJA	Manastir Kovilj kajsija	Kovilj	Kajsija	Srbija	40	700		2690	D
+RAKIJA	Stara Sokolova šljiva 5	Stara Sokolova	Šljiva, odležala	Srbija	40	700	5	2725	D
+RAKIJA	Stara Sokolova šljiva 12	Stara Sokolova	Šljiva, odležala	Srbija	40	700	12	10815	S
+RAKIJA	Stara Sokolova dunja	Stara Sokolova	Dunja	Srbija	40	700		3630	P
+RAKIJA	Stara Sokolova kruška	Stara Sokolova	Viljamovka	Srbija	40	700		3120	P
+RAKIJA	Stara Sokolova kajsija	Stara Sokolova	Kajsija	Srbija	40	700		3650	P
+RAKIJA	Stara Sokolova medovača	Stara Sokolova	Medovača	Srbija	30	700		2650	D
+RAKIJA	Stara Pesma šljivovica 7	Stara Pesma	Šljiva, odležala	Srbija	40	700	7	4500	P
+RAKIJA	Jelički Dukat šljiva	Jelički Dukat	Šljiva	Srbija	40	700		4320	P
+RAKIJA	Jelički Dukat 12	Jelički Dukat	Šljiva, odležala	Srbija	40	700	12	5550	S
+RAKIJA	Bojkovčanka šljiva 5	Bojkovčanka	Šljiva, odležala	Srbija	40	700	5	2725	D
+RAKIJA	Zlatna Dolina šljiva	Zlatna Dolina	Šljiva	Srbija	40	700		1940	D
+RAKIJA	Zlatna Dolina šljiva 12	Zlatna Dolina	Šljiva, odležala	Srbija	40	700	12	2950	P
+RAKIJA	Rtanjska Duša šljivovica	Rtanjska Duša	Šljiva	Srbija	40	700		3070	P
+RAKIJA	Uteha Naša	Uteha	Šljiva	Srbija	40	700		7245	S
+RAKIJA	Zavet šljiva 3	Zavet	Šljiva	Srbija	40	700	3	2090	D
+RAKIJA	Zavet šljiva 5	Zavet	Šljiva, odležala	Srbija	40	700	5	4790	P
+RAKIJA	Pevac dunja žuta	Pevac	Dunja	Srbija	40	700		2130	D
+RAKIJA	Perla šljiva	Perla	Šljiva	Srbija	40	700		3690	P
+RAKIJA	Frug Kalem kajsija	Frug	Kajsija	Srbija	40	700		3820	P
+RAKIJA	Kovačević kajsija	Kovačević	Kajsija	Srbija	40	700		2310	D
+RAKIJA	Marinković dunja	Marinković	Dunja	Srbija	40	700		1600	D
+RAKIJA	Emperus Zora šljiva	Emperus	Šljiva	Srbija	40	700		2420	D
+RAKIJA	Simex dunjevača	Simex	Dunja	Srbija	40	700		1395	B
+RAKIJA	Megdan šljiva	Megdan	Šljiva	Srbija	40	700		2205	D
+RAKIJA	Vučija rakija dunja	Vučija	Dunja	Srbija	40	700		3400	P
+RAKIJA	Budilica šljiva	Budilica	Šljiva	Srbija	40	700		3000	D
+RAKIJA	Plantaže lozova rakija	Plantaže	Loza	Crna Gora	40	1000		1900	D
+RUM	Bacardi Carta Blanca	Bacardi	Beli rum	Portoriko	37.5	700		2480	B
+RUM	Captain Morgan Original Spiced Gold	Captain Morgan	Spiced	Jamajka	35	700		2000	B
+RUM	Captain Morgan White	Captain Morgan	Beli rum	Jamajka	37.5	700		2030	B
+RUM	Havana Club Añejo 3	Havana Club	Beli rum	Kuba	40	700	3	2400	B
+RUM	Havana Club Añejo 7	Havana Club	Tamni rum	Kuba	40	700	7	3820	D
+RUM	Diplomático Reserva Exclusiva	Diplomático	Tamni rum	Venecuela	40	700	12	5540	P
+RUM	Ron Zacapa 23	Zacapa	Solera	Gvatemala	40	700		8000	S
+RUM	Ron Zacapa XO	Zacapa	Solera	Gvatemala	40	700		28000	K
+RUM	Don Papa	Don Papa	Tamni rum	Filipini	40	700		7650	P
+RUM	Plantation Original Dark	Plantation	Tamni rum	Barbados	40	700		2340	D
+RUM	Barceló Imperial	Barceló	Tamni rum	Dominikana	38	700		5080	P
+RUM	Brugal Añejo	Brugal	Tamni rum	Dominikana	38	700		2900	D
+RUM	Brugal 1888	Brugal	Tamni rum	Dominikana	40	700		10350	S
+RUM	Kraken Black Spiced	Kraken	Spiced	Karibi	40	700		2900*	D
+RUM	Bumbu Original	Bumbu	Spiced	Barbados	35	700		4920	P
+RUM	Bumbu XO	Bumbu	Tamni rum	Panama	40	700		6000	P
+RUM	Santiago de Cuba 12	Santiago de Cuba	Tamni rum	Kuba	40	700	12	10100	S
+RUM	Saint James Vieux	Saint James	Rhum agricole	Martinik	42	700		2500	D
+RUM	Pyrat XO Reserve	Pyrat	Tamni rum	Angvila	40	750		7300	P
+RUM	Appleton Estate Signature	Appleton	Tamni rum	Jamajka	40	700		2800*	D
+RUM	Chairman's Reserve 1931	Chairman's	Tamni rum	Sveta Lucija	46	700		16960	S
+RUM	Eminente Reserva	Eminente	Tamni rum	Kuba	41.3	700	7	7800	P
+DZIN	Gordon's London Dry	Gordon's	London Dry	Velika Britanija	37.5	700		1400	B
+DZIN	Gordon's Pink	Gordon's	Aromatizovan	Velika Britanija	37.5	700		1500	B
+DZIN	Beefeater	Beefeater	London Dry	Velika Britanija	40	700		2000	D
+DZIN	Bombay Sapphire	Bombay	London Dry	Velika Britanija	40	700		2500	D
+DZIN	Tanqueray London Dry	Tanqueray	London Dry	Velika Britanija	43.1	700		2500	D
+DZIN	Tanqueray No. Ten	Tanqueray	London Dry	Velika Britanija	47.3	700		4100	P
+DZIN	Tanqueray Flor de Sevilla	Tanqueray	Aromatizovan	Velika Britanija	41.3	700		2500	D
+DZIN	Hendrick's	Hendrick's	Škotski džin	Škotska	41.4	750		3740	P
+DZIN	Monkey 47	Monkey 47	Schwarzwald Dry	Nemačka	47	500		4000	S
+DZIN	Gin Mare	Gin Mare	Mediteranski	Španija	42.7	700		5000*	P
+DZIN	Larios Dry	Larios	Dry	Španija	37.5	1000		500	B
+DZIN	Finsbury Wild Strawberry	Finsbury	Aromatizovan	Nemačka	37.5	700		1400	B
+DZIN	Zarić Grof gin	Zarić	Dry	Srbija	40	700		3160	P
+DZIN	Luftbremzer	Plantaže	Dry	Crna Gora	40	700		4300	P
+DZIN	Scapegrace Black	Scapegrace	Dry	Novi Zeland	41.6	700		4680	P
+DZIN	Antidote London Dry	Antidote	London Dry	Srbija	40	700		1890	D
+VOTKA	Absolut	Absolut	Čista	Švedska	40	700		1750	D
+VOTKA	Absolut Citron	Absolut	Aromatizovana	Švedska	40	700		2120	D
+VOTKA	Smirnoff Red	Smirnoff	Čista	Velika Britanija	37.5	700		1500	B
+VOTKA	Finlandia	Finlandia	Čista	Finska	40	700		1400	B
+VOTKA	Stolichnaya	Stolichnaya	Čista	Letonija	40	700		1560	B
+VOTKA	Russian Standard Original	Russian Standard	Čista	Rusija	40	700		1400	B
+VOTKA	Grey Goose	Grey Goose	Čista	Francuska	40	700		5280	P
+VOTKA	Belvedere	Belvedere	Čista	Poljska	40	700		5500*	P
+VOTKA	Beluga Noble	Beluga	Čista	Rusija	40	700		6500*	S
+VOTKA	Beluga Gold Line	Beluga	Čista	Rusija	40	700		18500	K
+VOTKA	Ketel One	Ketel One	Čista	Holandija	40	700		3500*	P
+VOTKA	Chase Potato	Chase	Krompir	Velika Britanija	40	700		6400	P
+VOTKA	Keglevich	Keglevich	Čista	Italija	37.5	700		1050	B
+VOTKA	Eristoff	Eristoff	Čista	Gruzija	37.5	700		850	B
+VOTKA	Puschkin Red	Puschkin	Čista	Nemačka	37.5	700		1100	B
+VOTKA	Perun Grom	Perun	Čista	Srbija	40	700		1000	B
+TEKILA	José Cuervo Especial Silver	José Cuervo	Mixto, blanco	Meksiko	35	700		2100	B
+TEKILA	José Cuervo Especial Gold	José Cuervo	Mixto, gold	Meksiko	38	700		2100	B
+TEKILA	Olmeca Blanco	Olmeca	Mixto, blanco	Meksiko	38	700		2250	B
+TEKILA	Olmeca Gold	Olmeca	Mixto, gold	Meksiko	38	700		2340	B
+TEKILA	Sierra Silver	Sierra	Mixto, blanco	Meksiko	38	700		1730	B
+TEKILA	El Jimador Blanco	El Jimador	100% agava, blanco	Meksiko	38	700		3300*	D
+TEKILA	El Jimador Reposado	El Jimador	100% agava, reposado	Meksiko	38	700		3300	D
+TEKILA	Patrón Silver	Patrón	100% agava, blanco	Meksiko	40	700		9000	P
+TEKILA	Patrón Reposado	Patrón	100% agava, reposado	Meksiko	40	700		12450	S
+TEKILA	Patrón Añejo	Patrón	100% agava, añejo	Meksiko	40	700		8000	P
+TEKILA	Don Julio Blanco	Don Julio	100% agava, blanco	Meksiko	38	700		12600	S
+TEKILA	Don Julio Reposado	Don Julio	100% agava, reposado	Meksiko	38	700		14600	S
+TEKILA	Don Julio Añejo	Don Julio	100% agava, añejo	Meksiko	38	700		16500	S
+TEKILA	Don Julio 1942	Don Julio	100% agava, añejo	Meksiko	38	700		44400	K
+TEKILA	Herradura Reposado	Herradura	100% agava, reposado	Meksiko	40	700		6915	P
+TEKILA	Código 1530 Blanco	Código	100% agava, blanco	Meksiko	40	700		7770	P
+TEKILA	Siete Leguas Reposado	Siete Leguas	100% agava, reposado	Meksiko	38	700		13800	S
+TEKILA	Clase Azul Reposado	Clase Azul	100% agava, reposado	Meksiko	40	700		36210	K
+LIKER	Baileys Original	Baileys	Krem liker	Irska	17	700		2035	D
+LIKER	Jägermeister	Jägermeister	Biljni liker	Nemačka	35	700		1900*	D
+LIKER	Kahlúa	Kahlúa	Liker od kafe	Meksiko	16	700		2430	D
+LIKER	Disaronno Originale	Disaronno	Amaretto	Italija	28	700		2370	D
+LIKER	Aperol	Aperol	Bitter aperitiv	Italija	11	700		1700	D
+LIKER	Campari	Campari	Bitter aperitiv	Italija	25	700		1900*	D
+LIKER	Amarula Cream	Amarula	Krem liker	Južna Afrika	17	700		2250	D
+LIKER	Licor 43	Licor 43	Vanila, citrus	Španija	31	700		2700	D
+LIKER	Cointreau	Cointreau	Triple sec	Francuska	40	700		2900*	P
+LIKER	Grand Marnier Cordon Rouge	Grand Marnier	Pomorandža i konjak	Francuska	40	700		3500*	P
+LIKER	Gorki List	Gorki List	Pelinkovac	Hrvatska	28	700		1000	D
+LIKER	Unicum	Zwack	Biljni liker	Mađarska	40	700		1200	D
+LIKER	Bajadera	Badel	Krem liker	Hrvatska	16	700		1800	D
+LIKER	Vecchio Amaro del Capo	Caffo	Amaro	Italija	35	700		2100	D
+LIKER	Malibu	Malibu	Kokos i rum	Barbados	21	700		2150	B
+LIKER	Zarić Princeza	Zarić	Voćni liker	Srbija	25	700		2570	P
+LIKER	Tzuga liker od maline	Tzuga	Voćni liker	Srbija	20	700		3500	P
+VINO	Plantaže Vranac	Plantaže	Crveno, Vranac	Crna Gora	13	750		450	B
+VINO	Plantaže Vranac Pro Corde	Plantaže	Crveno, Vranac	Crna Gora	13.5	750		780	D
+VINO	Plantaže Vladika	Plantaže	Crveno, Vranac	Crna Gora	14	750		1935	P
+VINO	Plantaže Chardonnay	Plantaže	Belo, Chardonnay	Crna Gora	13	750		450	B
+VINO	Plantaže Crnogorski Sauvignon	Plantaže	Belo, Sauvignon Blanc	Crna Gora	12.5	750		450	B
+VINO	Plantaže Malvazija	Plantaže	Belo, Malvazija	Crna Gora	13	750		840	D
+VINO	Plantaže Krstač	Plantaže	Belo, Krstač	Crna Gora		750		500	B
+VINO	Tikveš T'ga za jug	Tikveš	Crveno, Vranec	S. Makedonija	13	750		475	B
+VINO	Tikveš Luda Mara	Tikveš	Belo, kupaža	S. Makedonija	13	750		950	D
+VINO	Tikveš Rose Classic	Tikveš	Roze	S. Makedonija	12.5	750		500	B
+VINO	Kovačević Chardonnay	Kovačević	Belo, Chardonnay	Srbija	13.5	750		1200	D
+VINO	Kovačević Aurelius	Kovačević	Crveno, kupaža	Srbija	14	750		1670	P
+VINO	Kovačević Orfelin	Kovačević	Belo	Srbija	12.5	750		575	B
+VINO	Radovanović Cabernet Sauvignon Reserve	Radovanović	Crveno, Cabernet Sauvignon	Srbija	14	750		3420	P
+VINO	Radovanović Cabernet Sauvignon Grand Reserva	Radovanović	Crveno, Cabernet Sauvignon	Srbija	14.5	750		10800	S
+VINO	Matalj Kremen	Matalj	Crveno, kupaža	Srbija	14	750		1845	P
+VINO	Aleksandrović Trijumf belo	Aleksandrović	Belo, kupaža	Srbija	13	750		1500*	D
+VINO	Aleksandrović Trijumf Noir	Aleksandrović	Crveno, Pinot Noir	Srbija	13.5	750		2400*	P
+VINO	Zvonko Bogdan Tamjanika	Zvonko Bogdan	Belo, Tamjanika	Srbija	12.5	750		1650	D
+VINO	Zvonko Bogdan Život teče	Zvonko Bogdan	Crveno, kupaža	Srbija	13.5	750		1500	D
+VINO	Erdevik Grand Trianon	Erdevik	Crveno, kupaža	Srbija	14	750		2610	P
+VINO	Erdevik Tri bele koze	Erdevik	Belo	Srbija	12	750		600	B
+VINO	Deurić Princeza na zrnu graška	Deurić	Belo, Tamjanika	Srbija	12.5	750		1065	D
+VINO	Rajković Prokupac Nobile	Rajković	Crveno, Prokupac	Srbija	14	750		3740	P
+VINO	Šapat Atila Plavi	Šapat	Crveno	Srbija	14	750		4090	P
+VINO	Doja Tamjanika	Doja	Belo, Tamjanika	Srbija	12.5	750		1225	D
+VINO	Doja Chardonnay Barrique	Doja	Belo, Chardonnay barrique	Srbija	13	750		1650	D
+VINO	Rašković Tamjanika	Rašković	Belo, Tamjanika	Srbija	12.5	750		1210	D
+VINO	Frug Sauvignon Blanc	Frug	Belo, Sauvignon Blanc	Srbija	13	750		1490	D
+VINO	Frug Chardonnay Signum	Frug	Belo, Chardonnay	Srbija	13.5	750		2110	P
+VINO	Temet Tri Morave belo	Temet	Belo, kupaža	Srbija	13	750		1590	D
+VINO	Temet Tri Morave crveno	Temet	Crveno, kupaža	Srbija	14	750		1480	D
+VINO	Dragojlović Husar	Dragojlović	Crveno	Srbija	14	750		3670	P
+VINO	Bovin Muscat Temjanika	Bovin	Belo, Muscat	S. Makedonija	12.5	750		1450	D
+VINO	Kabola Malvazija	Kabola	Belo, Malvazija	Hrvatska	13	750		2220	P
+VINO	Budimir Prokupac boje lila	Budimir	Crveno, Prokupac	Srbija	13.5	750		2150	P
+VINO	Jović Vranac Potrkanjski	Jović	Crveno, Vranac	Srbija	13.5	750		1635	D
+VINO	Bukovo Filigran Crna Tamjanika	Bukovo	Crveno, Crna Tamjanika	Srbija	13	750		1635	D
+VINO	Ralević Aurum	Ralević	Crveno	Srbija	14	750		3250	P
+VINO	Trivanović Shiraz Reserve	Trivanović	Crveno, Shiraz	Srbija	14	750		3080	P
+VINO	Petra Pinot Noir Barrique	Petra	Crveno, Pinot Noir	Srbija	13.5	750		3180	P
+VINO	Patrimonio Prizor Vranac Barrique	Patrimonio	Crveno, Vranac	Crna Gora	14.5	750		4500	P
+VINO	Conte Lorenzo Sormani Chianti Classico	Sormani	Crveno, Sangiovese	Italija	13	750		1300	D
+VINO	Renato Ratti Langhe Nebbiolo	Renato Ratti	Crveno, Nebbiolo	Italija	14	750		3525	P
+VINO	Altesino Rosso di Montalcino	Altesino	Crveno, Sangiovese	Italija	14	750		2775	P
+VINO	Torres Viña Sol	Torres	Belo	Španija	11.5	750		1200	D
+VINO	Casillero del Diablo Cabernet Sauvignon	Casillero del Diablo	Crveno, Cabernet Sauvignon	Čile	13.5	750		1100*	D
+VINO	Santa Rita 120 Cabernet Sauvignon	Santa Rita	Crveno, Cabernet Sauvignon	Čile	13.5	750		800*	B
+VINO	Jović Cabernet Sauvignon	Jović	Crveno, Cabernet Sauvignon	Srbija		750		1635	D
+VINO	Tikveš Temjanika	Tikveš	Belo, Temjanika	Severna Makedonija		750		900	B
+VINO	Šapat Terol	Šapat	Crveno, kupaža	Srbija		750		13700	K
+VINO	Šapat Cuvée	Šapat	Crveno, kupaža	Srbija		750		2050	P
+VINO	Tri Oraha Merlot	Tri Oraha	Crveno, Merlot	Srbija		750		6250	S
+VINO	Tri Oraha Cabernet Sauvignon	Tri Oraha	Crveno, Cabernet Sauvignon	Srbija		750		4900	S
+VINO	Đoković Syrah Selection	Đoković	Crveno, Syrah	Srbija		750		15500	K
+VINO	Aleksandrović Rodoslov Grand Reserve	Aleksandrović	Crveno, kupaža	Srbija		1500		13990	K
+VINO	Zadužbina Suveren	Zadužbina kralja Petra I	Crveno	Srbija		750		3385	P
+VINO	Madžić The Merlot	Madžić	Crveno, Merlot	Srbija		750		2100	P
+VINO	Milićević Vladavina Cabernet Sauvignon	Milićević	Crveno, Cabernet Sauvignon	Srbija		750		2150	P
+VINO	Koreni Merlot	Koreni	Crveno, Merlot	Srbija		750		1600	D
+VINO	Traško Fabulos Cabernet Sauvignon	Traško	Crveno, Cabernet Sauvignon	Srbija		750		1700	D
+VINO	Verus Biser crni	Verus	Crveno	Srbija		750		1395	D
+VINO	Deurić Talas crveni	Deurić	Crveno	Srbija		750		1050	D
+VINO	Anjino vino Zora	Anjino vino	Belo	Srbija		750		1870	P
+VINO	Aleksić Žuti cvet	Aleksić	Belo	Srbija		750		1120	D
+VINO	Zvonko Bogdan 9. Nebo Tamjanika	Zvonko Bogdan	Belo, Tamjanika	Srbija		750		1490	D
+VINO	Kamnik Temjanika	Kamnik	Belo, Temjanika	Severna Makedonija		750		1815	D
+VINO	Kamnik Ten Barrels Cabernet Sauvignon	Kamnik	Crveno, Cabernet Sauvignon	Severna Makedonija		750		7750	S
+VINO	Bovin My Way	Bovin	Crveno, kupaža	Severna Makedonija		750		30120	K
+VINO	Dragojlović Husar Chardonnay	Dragojlović	Belo, Chardonnay	Srbija		750		4100	S
+VINO	Krokan Fleur d'Oranger Muscat	Krokan	Belo, Muskat	Srbija		750		1800	P
+VINO	Tri Sunca Traminac Kasna Berba	Tri Sunca	Belo, Traminac, kasna berba	Srbija		750		13005	K
+VINO	Stina Prošek	Stina	Desertno, Prošek	Hrvatska		750		7855	K
+VINO	Torres Natureo	Torres	Belo, bezalkoholno	Španija	0.5	750		1300	D
+VINO	Valduero Tierra Alta en 2 Maderas	Valduero	Crveno, Tempranillo	Španija		750		4800	S
+VINO	Vega Sicilia Único	Vega Sicilia	Crveno, Tempranillo	Španija		750		80000	K
+VINO	Aldo Conterno Conca Tre Pile Barbera d'Alba	Aldo Conterno	Crveno, Barbera	Italija		750		5190	S
+VINO	Vietti Barolo Cerequio	Vietti	Crveno, Nebbiolo (Barolo)	Italija		750		27440	K
+VINO	Vie di Romans Vieris Sauvignon	Vie di Romans	Belo, Sauvignon Blanc	Italija		750		4895	S
+VINO	Château Petrus	Petrus	Crveno, Merlot (Pomerol)	Francuska		750		612060	K
+PENUSAVO	Moët & Chandon Brut Impérial	Moët & Chandon	Šampanjac, Brut	Francuska	12	750		7000	P
+PENUSAVO	Moët & Chandon Rosé Impérial	Moët & Chandon	Šampanjac, Rosé	Francuska	12	750		9110	S
+PENUSAVO	Dom Pérignon Vintage	Dom Pérignon	Šampanjac, Brut	Francuska	12.5	750		28000*	K
+PENUSAVO	Veuve Clicquot Brut	Veuve Clicquot	Šampanjac, Brut	Francuska	12	750		7500*	P
+PENUSAVO	Henkell Trocken	Henkell	Sekt	Nemačka	11.5	750		900	B
+PENUSAVO	Valdo Marca Oro Prosecco	Valdo	Prosecco	Italija	11	750		1665	D
+PENUSAVO	Villa Sandi Prosecco Millesimato	Villa Sandi	Prosecco Superiore	Italija	11	750		1640	D
+PENUSAVO	Aleksandrović Trijumf penušavac Rosé	Aleksandrović	Rosé, Brut	Srbija	12	750		1700	D
+PENUSAVO	Rubin Vronsky Rosé	Rubin	Rosé	Srbija	11.5	750		1770	D
+PENUSAVO	Martini Asti	Martini	Asti, slatko	Italija	7.5	750		1300*	B
+PENUSAVO	Freixenet Cordon Negro	Freixenet	Cava, Brut	Španija	11.5	750		1200*	B
+PENUSAVO	Arthur Metz Crémant Perle Noire	Arthur Metz	Crémant d'Alsace	Francuska	12	750		2500	D
+PENUSAVO	Berlucchi Franciacorta Rosé	Berlucchi	Franciacorta	Italija	12.5	750		5050	P
+PENUSAVO	Moët & Chandon Ice Impérial	Moët & Chandon	Šampanjac, Demi-sec	Francuska	12	750		9500	S
+PENUSAVO	Veuve Clicquot Rosé	Veuve Clicquot	Šampanjac, Rosé	Francuska	12	750		9890	S
+PENUSAVO	Taittinger Les Folies de la Marquetterie	Taittinger	Šampanjac, Brut	Francuska	12.5	750		12000	S
+PENUSAVO	Ruinart Blanc de Blancs	Ruinart	Šampanjac, Blanc de Blancs	Francuska	12.5	750		15000*	S
+VINO	Leptir Tamjanika	Leptir	Belo, Tamjanika	Srbija	12	750		700	B
+VINO	Tokaji Furmint	Tokaji	Belo, Furmint	Mađarska		750		1500*	D
+VINO	100 Žena Veliki Dečko	100 Žena	Crveno, Merlot, Cabernet franc, Cabernet sauvignon	Srbija		750		990	D
+PENUSAVO	Valmarone Prosecco	Valmarone	Prosecco	Italija		750		900*	B
+RAKIJA	Maxim Deda Maksimova Šljiva	Maxim	Šljiva	Srbija		700		1350	B
+RAKIJA	Zekić Classic Dunja	Zekić	Dunja	Srbija		200		1060	P
+# Dodato 22. dec 2026 (1.19)
+RAKIJA	Plantaže 13. Jul Lozova rakija	Plantaže	Loza	Crna Gora	40	1000		1699	B
+RAKIJA	Nonino Grappa Chardonnay Barrique	Nonino	Grapa, barrique	Italija	41	700		7900	S
+RAKIJA	MB Impex Dunja	MB Impex	Dunja	Srbija	40	700		2399	D
+RAKIJA	Radovača Kajsijevača	Radovača	Kajsija	Srbija	40	700		2399	D
+RAKIJA	Vino Župa Medena rakija	Vino Župa	Medovača	Srbija	25	700		1179	B
+RAKIJA	Porečje Vučje Viljamovka	Porečje Vučje	Viljamovka	Srbija	40	700		2049	D
+RAKIJA	Tok Šljiva 4 godine	Tok	Šljiva, odležala	Srbija	40	700	4	1499	D
+RAKIJA	Prestižna rakija	Prestižna	Šljiva	Srbija	40	700		5999	S
+RAKIJA	Tok Stom travarica	Tok	Travarica	Srbija	40	700		1499	D
+VINO	Čoka Ždrepčeva krv	Vinarija Čoka	Crveno	Srbija	12	1000		349	B
+VINO	Renato Ratti Barbera d'Asti	Renato Ratti	Crveno, Barbera	Italija	14	750		2475	P
+VINO	Integrale Piwi Glouglou	Integrale	Crveno, organsko, nefiltrirano	Srbija	12	750		1840	D
+VINO	Gómez-Rojo Cuvée Minami	Casa Rojo	Crveno, kupaža	Španija	14.5	750		7500	S
+VINO	Kraljevska vinarija Sauvignon Blanc	Kraljevska vinarija	Belo, Sauvignon Blanc	Srbija	13	750		1845	D
+VINO	Grand Sud Chardonnay	Grand Sud	Belo, Chardonnay	Francuska	12.5	1000		689	B
+VINO	Manfredi Gavi DOCG	Manfredi	Belo, Cortese	Italija	12	750		799	B
+VINO	Chevalier de Fauvert Sauvignon Blanc	Chevalier de Fauvert	Belo, Sauvignon Blanc	Francuska	12	750		499	B
+VINO	Tikveš Smederevka	Tikveš	Belo, Smederevka	Severna Makedonija	11.5	1000		649	B
+VINJAK	Janneau Armagnac VS	Janneau	Armagnac VS	Francuska	40	700		4894	P
+RUM	Barbadoza beli rum	Barbadoza	Beli rum	Srbija	37.5	700		1249	B
+RUM	Infamous No. 1	Infamous	Tamni rum	Karibi	40	500		6500	P
+VINO	Trapiche Malbec	Trapiche	Crveno, Malbec	Argentina	13.5	750		499	B
+VINO	Chevalier de Fauvert Merlot	Chevalier de Fauvert	Crveno, Merlot	Francuska	13	750		449	B
+VINO	Terre degli Eremi Montepulciano d'Abruzzo	Terre degli Eremi	Crveno, Montepulciano	Italija	13	750		958	B
+VOTKA	Absolut Raspberri	Absolut	Aromatizovana	Švedska	38	700		2124	D
+VOTKA	Keglevich Dinja	Keglevich	Aromatizovana	Italija	18	700		1159	B
+VOTKA	Keglevich Jagoda	Keglevich	Aromatizovana	Italija	18	700		1129	B
+VOTKA	Keglevich Grejpfrut	Keglevich	Aromatizovana	Italija	18	700		999	B
+VOTKA	Vuk vodka	Premium Spirits	Čista	Srbija	40	700		1399	B
+VOTKA	Żołądkowa Gorzka de Luxe	Stock	Čista	Poljska	40	500		549	B
+VOTKA	Rubin Atlantic	Rubin	Čista	Srbija	40	1000		799	B
+LIKER	Aura Maslina i badem	Aura	Biljni liker	Srbija	25	700		2455	D
+RAKIJA	Zlatna dolina Šljiva 2 godine	Zlatna dolina	Šljiva, odležala	Srbija	45	700	2	1725	B
+RAKIJA	Zlatna biserka Šljiva	Zlatna biserka	Šljiva	Srbija	45	1000		1730	B
+RAKIJA	Zlatna dolina Dunja	Zlatna dolina	Dunja	Srbija	40	700		2250	D
+RAKIJA	Memento Šljiva	Memento	Šljiva	Srbija	40	700		4560	P
+RAKIJA	Milenković Šljiva 12 godina	Milenković	Šljiva, odležala	Srbija	42	700	12	3300	D
+RAKIJA	Momirović Vizantija Šljiva	Momirović	Šljiva	Srbija	38	700		2610	D
+RAKIJA	Manastir Kovilj Zeleni orah	Manastir Kovilj	Zeleni orah	Srbija	30	700		1870	B
+RAKIJA	Yebiga Prva	Yebiga	Šljiva	Srbija	43	700		3520	P
+RAKIJA	Jelički dukat Šljiva	Jelički dukat	Šljiva	Srbija	43	700		4540	P
+RAKIJA	Manastir Fenek Karađorđev konak Šljiva	Manastir Fenek	Šljiva	Srbija	40	700		3085	D
+RAKIJA	Aleksandar Dunja	Aleksandar	Dunja	Srbija	40	700		2050	D
+RAKIJA	Gružanska nit Šljiva	Gružanska nit	Šljiva	Srbija	42	750		4360	P
+VISKI	Kujira Ryukyu	Kujira	Japanese Whisky, Okinawa	Japan	46	700		4700	P
+VISKI	Proper No. Twelve	Proper No. Twelve	Blended Irish	Irska	40	700		5445	P
+VISKI	Laphroaig Select	Laphroaig	Single Malt, Islay	Škotska	40	700		5780	P
+VISKI	The Busker Triple Cask	The Busker	Blended Irish	Irska	40	700		2660	D
+VISKI	Kilchoman Machir Bay	Kilchoman	Single Malt, Islay	Škotska	46	700		7485	S
+VISKI	GlenAllachie 12	GlenAllachie	Single Malt, Speyside	Škotska	46	700	12	7810	S
+VISKI	The Glen Grant Arboralis	Glen Grant	Single Malt, Speyside	Škotska	40	700		3550	P
+VISKI	The Macallan 15 Double Cask	The Macallan	Single Malt, Speyside	Škotska	43	700	15	27180	K
+VISKI	Yamazakura Blended	Yamazakura	Blended Japanese	Japan	40	700		8320	S
+RUM	Takamaka Dark Spiced	Takamaka	Spiced	Sejšeli	38	700		2420	D
+RUM	Centenario 7	Centenario	Tamni rum	Kostarika	40	700	7	2765	D
+DZIN	The Botanist	The Botanist	Islay Dry Gin	Škotska	46	700		6170	P
+DZIN	Sinner gin	Podrum Palić	London Dry	Srbija	42	700		1600	B
+LIKER	Amaro Montenegro	Montenegro	Amaro	Italija	23	700		2100	D
+VISKI	Kaijin Blended	Kaijin	Blended Japanese	Japan	40	700		2400	D
