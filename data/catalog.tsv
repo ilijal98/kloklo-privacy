@@ -1748,3 +1748,68 @@ VOTKA	Maxi Premia Vodka	Maxi	Votka	Srbija		700		489	B
 VOTKA	Skyy Vodka	Skyy	Votka	SAD	40	700		2150	D
 VOTKA	Ostoya Vodka	Ostoya	Votka	Poljska		700		4399	P
 VOTKA	Chopin Potato	Chopin	Votka	Poljska	40	700		5099	P
+# Dodato 31. dec 2026 (1.34)
+OSTALO	Martini Bianco	Martini	Vermut, slatki beli	Italija	15	1000		1499	B
+OSTALO	Martini Rosso	Martini	Vermut, slatki crveni	Italija	15	1000		1509	B
+OSTALO	Martini Extra Dry	Martini	Vermut, suvi	Italija		1000		1509	B
+OSTALO	Martini Rosato	Martini	Vermut, roze	Italija	15	1000		1509	B
+OSTALO	Status Sangria	Status	Sangrija	Srbija		1000		350	B
+OSTALO	Čoka Di Luna Sangria White	Čoka	Sangrija, bela	Srbija		1000		395	B
+OSTALO	Pepito Sangria Original	Pepito	Sangrija	Kanada		1000			B
+OSTALO	Red Star Erguotou	Red Star	Baijiu	Kina					B
+DZIN	Bulldog London Dry Gin	Bulldog	London Dry	Velika Britanija	40	700		3299	D
+DZIN	Star of Bombay	Bombay	London Dry	Velika Britanija	47.5	700		4410	P
+DZIN	Bombay Sapphire Sunset	Bombay	Aromatizovan	Velika Britanija	43	700			D
+VOTKA	Wodka Gorbatschow	Gorbatschow	Čista	Nemačka	37.5	700		1145	B
+VOTKA	Pyat Ozer	Pyat Ozer	Čista	Rusija	40	500			B
+VOTKA	Chinggis Vodka	Chinggis	Čista	Mongolija					D
+VOTKA	Burnett's Pink Lemonade	Burnett's	Aromatizovana, limunada	SAD	35	750			B
+VOTKA	Journeyman Red Arrow Vodka	Journeyman	Organska	SAD		750			P
+VISKI	William Lawson's	William Lawson's	Blended Scotch	Škotska	40	700			B
+VISKI	Ballantine's 12	Ballantine's	Blended Scotch	Škotska	40	700	12		P
+VISKI	Glenmorangie Astar	Glenmorangie	Single Malt, Highland	Škotska					P
+BURBON	Tincup American Whiskey	Tincup	American Whiskey	SAD	42	750			D
+LIKER	Ballantine's Sweet Blend	Ballantine's	Karamela i vanila	Škotska	30	700			B
+LIKER	Passoã	Passoã	Marakuja	Francuska		700			B
+LIKER	Southern Comfort	Southern Comfort	Voćni, viski	SAD	35	700		2630	D
+LIKER	Becherovka Original	Becherovka	Biljni	Češka	38				D
+LIKER	Maraska Pelinkovac	Maraska	Pelinkovac	Hrvatska	28	1000			B
+LIKER	Dalmacijavino Dalmatinski Pelinkovac	Dalmacijavino	Pelinkovac	Hrvatska					B
+LIKER	Amarula Vanilla Spice	Amarula	Krem liker, vanila	Južna Afrika	15.5	700			D
+LIKER	John D. Taylor's Velvet Falernum	Velvet Falernum	Falernum, začini i limeta	Barbados	11				D
+LIKER	Giffard Menthe-Pastille	Giffard	Menta	Francuska	24	700			D
+LIKER	L'Héritier-Guyot Crème de Mûre	L'Héritier-Guyot	Kupina	Francuska		700			B
+LIKER	Boliane Gentiane	Boliane	Aperitiv, lincura	Francuska					B
+RUM	Stroh 80	Stroh	Aromatizovan	Austrija	80				P
+RUM	Maraska Room	Maraska	Aromatizovan	Hrvatska	35	1000			B
+RUM	Havana Club Añejo Blanco	Havana Club	Beli rum	Kuba	37.5	700		2004	B
+RUM	Gosling's Black Seal	Gosling's	Tamni rum	Bermuda	40	700			D
+RUM	Bundaberg Original	Bundaberg	Zlatni rum	Australija		700			D
+RUM	Isautier Arrangé Banane Flambée	Isautier	Rhum arrangé, banana	Reunion	40	500			D
+TEKILA	Sauza Gold	Sauza	Gold	Meksiko	38	700			B
+VINJAK	E&J VSOP	E&J	Brendi, VSOP	SAD	40	750			D
+RAKIJA	Takovo Šljivovica	Takovo	Šljiva	Srbija	40	700			B
+RAKIJA	R. Jelínek Slivovice	R. Jelínek	Šljiva	Češka	45	500			D
+VINO	Vinokalem Vranac	Vinokalem	Crveno, Vranac	Srbija	11.5	1000			B
+VINO	Mouton Cadet Bordeaux	Baron Philippe de Rothschild	Crveno, kupaža	Francuska		750			D
+VINO	Gato Negro Sauvignon Blanc	Gato Negro	Belo, Sauvignon Blanc	Čile	13	750			B
+VINO	Oveja Negra Carmenère Merlot Reserva	Oveja Negra	Crveno, Carmenère i Merlot	Čile		750			B
+VINO	Les Terrasses Occitanes Fitou	Les Terrasses Occitanes	Crveno, kupaža	Francuska	12.5	750			B
+VINO	Grand Bateau Bordeaux	Grand Bateau	Crveno, kupaža	Francuska		750			D
+VINO	Château Relais de la Poste	Château Relais de la Poste	Crveno, kupaža	Francuska		750			D
+VINO	Tiffán's Villányi Immortal	Tiffán's	Crveno, kupaža	Mađarska		750			D
+VINO	Petrény Big Band Egri Bikavér Superior	Petrény	Crveno, Bikavér	Mađarska		750			D
+VINO	BB Balatonboglári Merlot	BB	Crveno, Merlot	Mađarska		750			B
+VINO	Juhász Egri Bikavér	Juhász	Crveno, Bikavér	Mađarska		750			D
+VINO	Ostoros Egri Bikavér	Ostoros	Crveno, Bikavér	Mađarska		750			B
+VINO	Bogle Cabernet Sauvignon	Bogle	Crveno, Cabernet Sauvignon	SAD		750			D
+VINO	La Universal Dido	La Universal	Crveno, Montsant	Španija		750			D
+VINO	Quinta do Infantado Porto Vintage	Quinta do Infantado	Porto	Portugal		750			P
+VINO	Skouras Akres White	Skouras	Belo	Grčka		750			B
+VINO	Amra	Vina i vode Abhazije	Crveno, polusuvo	Abhazija		750			B
+VINO	Lykhny	Vina i vode Abhazije	Crveno, poluslatko	Abhazija		750			B
+VINO	Chegem	Vina i vode Abhazije	Crveno, suvo	Abhazija		750			B
+VINO	Psou	Vina i vode Abhazije	Belo, poluslatko	Abhazija		750			B
+VINO	Anakopia	Vina i vode Abhazije	Belo, polusuvo	Abhazija		750			B
+PENUSAVO	Bernard Tornay Brut	Bernard Tornay	Šampanjac, brut	Francuska		750			P
+PENUSAVO	Civ & Civ Lambrusco di Modena	Civ & Civ	Lambrusco	Italija		750			B
